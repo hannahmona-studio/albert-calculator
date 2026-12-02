@@ -1,0 +1,41 @@
+﻿{
+  /* App's official name
+  "name": "Albert-Calculator",
+  
+  /* Short name for home screen
+  "short_name": "Albert-Calculator",
+  
+  /* App description
+  "description": "Orb Fanmade App",
+  
+  /* URL opened when starting the app
+  "start_url": "./index.html",
+  
+  /* Display mode (standalone hides browser UI)
+  "display": "standalone",
+  
+  /* Background color of splash screen
+  "background_color": "#efece5",
+  
+  /* Theme color of browser toolbar
+  "theme_color": "#744847",
+  
+  /* Screen orientation / (any = rotation allowed) */
+  "orientation": "any",
+  
+  /* Icons used for home screen
+  "icons": [
+    {
+      "src": "./icon192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
